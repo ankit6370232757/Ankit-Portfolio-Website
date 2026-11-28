@@ -75,7 +75,7 @@ const About = () => (
           gyroscope={false}
         >
           <div className="portrait-frame">
-            <img src={profileImage} alt="Ankit Kumar Rath" fetchpriority="high" />
+            <img src={profileImage} alt="Ankit Kumar Rath" />
             <div className="portrait-caption">
               <div>
                 <strong>Ankit Kumar Rath</strong>
