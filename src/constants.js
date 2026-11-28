@@ -34,268 +34,238 @@ import postgreLogo from './assets/tech_logo/postgre.png';
 import csharpLogo from './assets/tech_logo/csharp.png';
 
 // Experience Section Logo's
-import webverseLogo from './assets/company_logo/webverse_logo.png';
-import agcLogo from './assets/company_logo/agc_logo.png';
-import newtonschoolLogo from './assets/company_logo/newtonschool_logo.png';
+import qlithLogo from './assets/company_logo/qlith_logo.jpeg';
+import litLogo from './assets/company_logo/lit_logo.jpeg';
+
 
 // Education Section Logo's
-import glaLogo from './assets/education_logo/gla_logo.png';
-import bsaLogo from './assets/education_logo/bsa_logo.png';
-import vpsLogo from './assets/education_logo/vps_logo.png';
+import jsLogo from './assets/education_logo/js_logo.jpeg';
+import gietLogo from './assets/education_logo/giet_logo.png';
+import vpsLogo from './assets/education_logo/GNUB_logo.jpeg';
 
 // Project Section Logo's
-import githubdetLogo from './assets/work_logo/github_det.png';
-import csprepLogo from './assets/work_logo/cs_prep.png';
-import movierecLogo from './assets/work_logo/movie_rec.png';
-import taskremLogo from './assets/work_logo/task_rem.png';
-import npmLogo from './assets/work_logo/npm.png';
-import webverLogo from './assets/work_logo/web_dig.png';
-import cmLogo from './assets/work_logo/cm.png';
-import imagesearchLogo from './assets/work_logo/image_search.png';
+import meeshoLogo from './assets/work_logo/meesho.png';
+import weatherLogo from './assets/work_logo/weather_logo.png';
+import calLogo from './assets/work_logo/cal_lo.png';
+import todoLogo from './assets/work_logo/todo_logo.png';
 import removebgLogo from './assets/work_logo/remove_bg.png';
 
 
-export const SkillsInfo = [
-  {
-    title: 'Frontend',
-    skills: [
-      { name: 'HTML', logo: htmlLogo },
-      { name: 'CSS', logo: cssLogo },
-      { name: 'SASS', logo: sassLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
-      { name: 'React JS', logo: reactjsLogo },
-      { name: 'Angular', logo: angularLogo },
-      { name: 'Redux', logo: reduxLogo },
-      { name: 'Next JS', logo: nextjsLogo },
-      { name: 'Tailwind CSS', logo: tailwindcssLogo },
-      { name: 'GSAP', logo: gsapLogo },
-      { name: 'Material UI', logo: materialuiLogo },
-      { name: 'Bootstrap', logo: bootstrapLogo },
-    ],
-  },
-  {
-    title: 'Backend',
-    skills: [
-      { name: 'Springboot', logo: springbootLogo },
-      { name: 'Node JS', logo: nodejsLogo },
-      { name: 'Express JS', logo: expressjsLogo },
-      { name: 'MySQL', logo: mysqlLogo },
-      { name: 'MongoDB', logo: mongodbLogo },
-      { name: 'Firebase', logo: firebaseLogo },
-      { name: 'PostgreSQL', logo: postgreLogo },
-    ],
-  },
-  {
-    title: 'Languages',
-    skills: [
-      { name: 'C', logo: cLogo },
-      { name: 'C++', logo: cppLogo },
-      { name: 'Java', logo: javaLogo },
-      { name: 'Python', logo: pythonLogo },
-      { name: 'C-Sharp', logo: csharpLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
-      { name: 'TypeScript', logo: typescriptLogo },
-    ],
-  },
-  {
-    title: 'Tools',
-    skills: [
-      { name: 'Git', logo: gitLogo },
-      { name: 'GitHub', logo: githubLogo },
-      { name: 'VS Code', logo: vscodeLogo },
-      { name: 'Postman', logo: postmanLogo },
-      { name: 'Compass', logo: mcLogo },
-      { name: 'Vercel', logo: vercelLogo },
-      { name: 'Netlify', logo: netlifyLogo },
-      { name: 'Figma', logo: figmaLogo },
-    ],
-  },
+export const SkillsInfo = [{
+        title: 'Frontend',
+        skills: [
+            { name: 'HTML', logo: htmlLogo },
+            { name: 'CSS', logo: cssLogo },
+            { name: 'SASS', logo: sassLogo },
+            { name: 'JavaScript', logo: javascriptLogo },
+            { name: 'React JS', logo: reactjsLogo },
+            { name: 'Angular', logo: angularLogo },
+            { name: 'Redux', logo: reduxLogo },
+            { name: 'Next JS', logo: nextjsLogo },
+            { name: 'Tailwind CSS', logo: tailwindcssLogo },
+            { name: 'GSAP', logo: gsapLogo },
+            { name: 'Material UI', logo: materialuiLogo },
+            { name: 'Bootstrap', logo: bootstrapLogo },
+        ],
+    },
+    {
+        title: 'Backend',
+        skills: [
+            { name: 'Springboot', logo: springbootLogo },
+            { name: 'Spring Security' },
+            { name: 'Node JS', logo: nodejsLogo },
+            { name: 'Express JS', logo: expressjsLogo },
+            { name: 'REST APIs' },
+            { name: 'Microservices' },
+            { name: 'MySQL', logo: mysqlLogo },
+            { name: 'MongoDB', logo: mongodbLogo },
+            { name: 'Firebase', logo: firebaseLogo },
+            { name: 'PostgreSQL', logo: postgreLogo },
+            { name: 'AWS (EC2, S3, IAM)' },
+        ],
+    },
+    {
+        title: 'Languages',
+        skills: [
+            { name: 'C', logo: cLogo },
+            { name: 'C++', logo: cppLogo },
+            { name: 'Java', logo: javaLogo },
+            { name: 'Python', logo: pythonLogo },
+            { name: 'C-Sharp', logo: csharpLogo },
+            { name: 'JavaScript', logo: javascriptLogo },
+            { name: 'TypeScript', logo: typescriptLogo },
+            { name: 'SQL' },
+        ],
+    },
+    {
+        title: 'Tools',
+        skills: [
+            { name: 'Git', logo: gitLogo },
+            { name: 'GitHub', logo: githubLogo },
+            { name: 'VS Code', logo: vscodeLogo },
+            { name: 'Postman', logo: postmanLogo },
+            { name: 'Compass', logo: mcLogo },
+            { name: 'Vercel', logo: vercelLogo },
+            { name: 'Netlify', logo: netlifyLogo },
+            { name: 'Figma', logo: figmaLogo },
+        ],
+    },
+    {
+        title: 'Coursework',
+        skills: [
+            { name: 'Data Structures & Algorithms' },
+            { name: 'Object-Oriented Programming' },
+            { name: 'Operating Systems' },
+            { name: 'Database Management' },
+        ],
+    },
 ];
 
-  export const experiences = [
-    {
-      id: 0,
-      img: webverseLogo,
-      role: "Fullstack Developer",
-      company: "Webverse Digital",
-      date: "April 2024 - Present",
-      desc: "Developed dynamic and scalable web applications using the MERN stack, handling both frontend and backend development. Collaborated with cross-functional teams to build responsive UI, implement RESTful APIs, and optimize application performance in an agile environment.",
-      skills: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "React JS",
-        "TypeScript",
-        "Node JS",
-        "Tailwind CSS",
-        "MongoDb",
-        "Redux",
-        " Next Js",
-      ],
+export const experiences = [{
+        id: 0,
+        img: qlithLogo,
+        role: "Fullstack Developer",
+        company: "Qlith Innovation Private Limited",
+        date: "June 2026 - August 2026",
+        desc: "Developed full-stack applications and REST APIs using the MERN stack. Built responsive React and Tailwind interfaces, integrated backend services, and helped debug and optimize application performance.",
+        skills: [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React JS",
+            "Node JS",
+            "Express JS",
+            "MongoDB",
+            "Tailwind CSS",
+            "REST APIs",
+        ],
     },
     {
-      id: 1,
-      img: agcLogo,
-      role: "Fullstack Engineer",
-      company: "Agumentik Group of Companies",
-      date: "July 2023 - March 2024",
-      desc: "Contributed to innovative projects as a Fullstack Engineer, leading both frontend and backend development using technologies such as HTML, CSS, JavaScript, PHP, SQL, Bootstrap, and ReactJS. Worked closely with the team to deliver responsive, high-performance web applications and improve user experience through seamless integration of various technologies.",
-      skills: [
-        "ReactJS",
-        "Redux",
-        "JavaScript",
-        "Tailwind CSS",
-        "HTML",
-        "CSS",
-        "SQL",
-      ],
+        id: 1,
+        img: litLogo,
+        role: "CoreJava Training",
+        company: "Lakshya Institute of Technology",
+        date: "August 2024 - October 2024",
+        desc: "I completed a core Java training program, which covered fundamental concepts such as variables, data types, operators, control structures, functions, and object-oriented programming (OOP) principles. Through hands-on coding exercises, projects, and real-world examples, I gained practical experience in Java programming and developed skills.",
+        skills: [
+
+            "Java",
+
+            "HTML",
+            "CSS",
+            "SQL",
+        ],
+    },
+
+];
+
+export const education = [{
+        id: 0,
+        img: gietLogo,
+        date: "2022 - 2026",
+        school: "Gandhi Institute for Education and Technology, Bhubaneswar",
+        grade: "8.91 SGPA",
+        desc: "Studied Information Technology with coursework in data structures, object-oriented programming, operating systems, databases, and software development.",
+        degree: "B.Tech in Information Technology",
     },
     {
-      id: 2,
-      img: newtonschoolLogo,
-      role: "Frontend Intern",
-      company: "Newton School",
-      date: "September 2021 - August 2022",
-      desc: "Worked as a Frontend Developer Intern, designing and implementing scalable UI components and responsive websites using HTML, CSS, JavaScript, Bootstrap, and Material UI. Collaborated with the design team to translate wireframes and prototypes from Figma into interactive, user-friendly web pages.",
-      skills: [
-        "HTML",
-        "CSS",
-        "Javascript",
-        "Bootstrap",
-        "Figma",
-        "Material UI",
-      ],
-    },
-  ];
-  
-  export const education = [
-    {
-      id: 0,
-      img: glaLogo,
-      school: "GLA University, Mathura",
-      date: "Sept 2022 - July 2024",
-      grade: "7.81 CGPA",
-      desc: "I have completed my Master's degree (MCA) in Computer Applications from GLA University, Mathura. During my time at GLA, I gained a strong foundation in programming, software development, and computer science principles. I have studied courses such as Data Structures, Algorithms, Object-Oriented Programming, Database Management Systems, Web Development, and Software Engineering. I actively participated in various workshops and technical events, which enhanced my skills and knowledge. My experience at GLA University has been instrumental in shaping my technical abilities and professional growth.",
-      degree: "Master of Computer Applications - MCA",
+        id: 1,
+        img: jsLogo,
+        school: "Jhadeswar Residential College, Balasore",
+        date: "Apr 2020 - May 2022",
+        grade: "9.37 CGPA",
+        desc: "Completed Intermediate education in Physics, Chemistry, and Mathematics at Jhadeswar Residential College, Balasore.",
+        degree: "HSE(XII) - PCM with Computer Science",
     },
     {
-      id: 1,
-      img: bsaLogo,
-      school: "BSA College, Mathura",
-      date: "Sept 2018 - Aug 2021",
-      grade: "73.2%",
-      desc: "I completed my Bachelor's degree in Computer Science (B.Sc.) from BSA College, Mathura. Throughout my studies, I was immersed in a variety of subjects that deepened my understanding of computing and technology. From exploring Data Structures and Algorithms to diving into Web Development and Database Management Systems, I gained practical insights into the world of software development. My time at BSA College allowed me to work on projects that applied theoretical concepts to real-world problems.",
-      degree: "Bachelor of Science - BSC (Computer Science)",
+        id: 2,
+        img: vpsLogo,
+        school: "GNUB School,Tuta,Sampei",
+        date: "Apr 2018 - March 2020",
+        grade: "81.92%",
+        desc: "I completed my class 10 education from GNUB School, Tuta, under the BSE board,where I'm building a strong foundation in various subjects, including mathematics, science, and languages. Through regular assessments, projects, and extracurricular activities, I'm developing my problem-solving skills, critical thinking, and time management abilities. This academic year is crucial in shaping my future academic pursuits and helping me discover my interests and strengths.",
+        degree: "BSE(X), Science with Computer Application",
+    },
+];
+
+export const projects = [{
+        id: 5,
+        title: "Personal Portfolio",
+        description: "A responsive portfolio showcasing full-stack projects and an AI-powered assistant, with a focus on clear project stories and smooth interactions.",
+        visual: "portfolio",
+        tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "Gemini API", "Web3Forms"],
+        webapp: "https://ankitrathportfolios.netlify.app/",
+        webappLabel: "Visit portfolio",
+        featured: true,
     },
     {
-      id: 2,
-      img: vpsLogo,
-      school: "Vatsalya Public School Govardhan, Mathura",
-      date: "Apr 2017 - March 2018",
-      grade: "78%",
-      desc: "I completed my class 12 education from Vatsalya Public School, Govardhan, under the CBSE board, where I studied Physics, Chemistry, and Mathematics (PCM) with Computer Science.",
-      degree: "CBSE(XII) - PCM with Computer Science",
+        id: 6,
+        title: "Salon Appointment & Management System",
+        description: "A role-based salon platform for appointment booking and customer management, with secure authentication and REST APIs.",
+        visual: "salon",
+        tags: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "REST API"],
+        webapp: "https://salon-bliss.netlify.app/",
+        webappLabel: "Visit live site",
+        featured: true,
     },
     {
-      id: 3,
-      img: vpsLogo,
-      school: "Vatsalya Public School Govardhan, Mathura",
-      date: "Apr 2015 - March 2016",
-      grade: "87.5%",
-      desc: "I completed my class 10 education from Vatsalya Public School, Govardhan, under the CBSE board, where I studied Science with Computer.",
-      degree: "CBSE(X), Science with Computer Application",
-    },
-  ];
-  
-  export const projects = [
-    {
-      id: 0,
-      title: "GitHub Profile Detective",
-      description:
-        "A powerful and user-friendly React.js application designed to uncover and showcase detailed GitHub profile information. Simply enter a GitHub username, and the app fetches comprehensive data, including profile stats, repositories, followers, and contributions. The intuitive interface ensures a seamless experience, making it a must-visit tool for developers and recruiters.",
-      image: githubdetLogo,
-      tags: ["HTML", "CSS", "JavaScript", "React JS", "API"],
-      github: "https://github.com/codingmastr/GitHub-Profile-Search-App-Using-React-JS",
-      webapp: "https://githubprofiledetective.netlify.app/",
+        id: 7,
+        title: "MediX IQ",
+        description: "A cross-platform healthcare app for appointments, patient records, prescription tracking, and secure clinical workflows.",
+        visual: "healthcare",
+        tags: ["Java", "Spring Boot", "MongoDB", "AWS", "React.js", "Capacitor"],
+        webapp: "https://github.com/nilamanidhal/MedixIQ-update-release/releases/download/v1.6.0/MedixIQ.1.6.0.apk",
+        webappLabel: "Download Android app",
+        featured: true,
     },
     {
-      id: 1,
-      title: "CS Prep",
-      description:
-        "A full-stack quiz-based platform designed for GATE/UGC NET students to practice previous year questions and create customized tests. The platform offers comprehensive profile stats and detailed results, helping students track and improve their preparation journey effectively.",
-      image: csprepLogo,
-      tags: ["React JS", "Node.js", "MongoDB", "Express", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/CSPrep",
-      webapp: "https://csprep.netlify.app/",
+        id: 0,
+        title: "Meesho Product Listing UI",
+        description: "A polished product-listing interface with a clear product grid, category navigation, and responsive shopping layout.",
+        image: meeshoLogo,
+        tags: ["HTML", "CSS", "JavaScript", "API"],
+        github: "https://github.com/ankit6370232757/Qlith-Meesho-product-Listing-UI",
+        webapp: "https://meeshoproductlistinguiproject.netlify.app/",
     },
     {
-      id: 2,
-      title: "Movie Recommendation App",
-      description:
-        "A React-based web application that provides movie recommendations based on different criteria, such as genres, user preferences, and popular trends. The intuitive design and smooth experience make it a go-to app for movie enthusiasts.",
-      image: movierecLogo,
-      tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/Movie-Recommendation-App",
-      webapp: "https://movie-recommendation-app-jet.vercel.app/",
+        id: 1,
+        title: "Image Background Remover",
+        description: "An efficient background removal app built with React.js and API integration. Users can upload any image, remove the background, and download the transparent version for further use.",
+        image: removebgLogo,
+        tags: ["React JS", "API", "Image Processing", "HTML", "CSS", "Javascript"],
+        github: "https://github.com/ankit6370232757/Image-Background-Remover",
+        webapp: "https://backgroundremovera.netlify.app/",
+    },
+
+    {
+        id: 2,
+        title: "Weather App",
+        description: "A weather app provides users with real-time updates on current weather conditions, forecasts, and alerts. It typically features temperature, humidity, wind speed, and precipitation details, along with forecasts for the next few days. Many weather apps also offer additional features like radar imagery and air quality indexes. With intuitive interfaces and customizable settings, weather apps help users plan their daily activities and stay informed about changing weather conditions.",
+        image: weatherLogo,
+        tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
+        github: "https://github.com/ankit6370232757/moive-app",
+        webapp: "https://weatherapplicationby.netlify.app/",
     },
     {
-      id: 3,
-      title: "Email Validator NPM Package",
-      description:
-        "An efficient and customizable NPM package for validating email addresses. Built using React.js and Node.js, it provides robust validation features to help developers ensure that email inputs meet required formats and standards.",
-      image: npmLogo,
-      tags: ["React JS", "Node.js", "NPM", "Validation"],
-      github: "https://github.com/codingmastr/cmtk-email-validator",
-      webapp: "https://www.npmjs.com/package/cmtk-email-validator",
+        id: 3,
+        title: "Simple Calculator",
+        description: "A simple calculator built using HTML, CSS, and JavaScript performs basic arithmetic operations like addition, subtraction, multiplication, and division. The HTML structure defines the calculator's layout, while CSS styles it for a user-friendly interface. JavaScript handles the calculations, processing user input and displaying results.",
+        image: calLogo,
+        tags: ["React JS", "HTML", "CSS", "JavaScript"],
+        github: "https://github.com/ankit6370232757/calculator",
+        webapp: "https://calculatorsimpleones.netlify.app/",
     },
     {
-      id: 4,
-      title: "Task Reminder Chrome Extension Tool",
-      description:
-        "A productivity-boosting Chrome extension designed to help users manage and remember their daily tasks. Built using JavaScript, it offers a simple interface with reminders and task notifications to keep users on track.",
-      image: taskremLogo,
-      tags: ["JavaScript", "Chrome Extension", "HTML", "CSS"],
-      github: "https://github.com/codingmastr/Task-Reminder-Tool",
-      webapp: "chrome://extensions/?id=kngheeibjnnidhfoomkpnbeghackheci",
+        id: 4,
+        title: "To-Do List ",
+        description: "A to-do list application built with HTML, CSS, and JavaScript allows users to manage tasks efficiently. Users can add new tasks, mark them as completed, and remove them as needed. The HTML structure organizes the list, CSS styles it for a clean interface, and JavaScript adds interactivity, enabling dynamic updates and task management. This project showcases the power of front-end technologies in creating practical and user-friendly applications.",
+        image: todoLogo,
+        tags: ["HTML", "CSS", "JavaScript"],
+        github: "https://github.com/ankit6370232757/To-Do-List",
+        webapp: "https://todolistworksss.netlify.app/",
     },
-    {
-      id: 5,
-      title: "Webverse Digital",
-      description:
-        "The official website for Webverse Digital, a creative digital marketing agency. Built using HTML, CSS, and JavaScript, it features visually appealing animations and a clean design to showcase the agency's services.",
-      image: webverLogo,
-      tags: ["HTML", "CSS", "JavaScript", "Framer Motion"],
-      github: "https://github.com/codingmastr/Webverse-Digital",
-      webapp: "https://webversedigital.com/",
-    },
-    {
-      id: 6,
-      title: "Coding Master",
-      description:
-        "An ed-tech platform where users can access tech and coding-related blogs, notes, interview questions, e-books, and premium content with payment integration. Built with full-stack technologies for a seamless learning experience.",
-      image: cmLogo,
-      tags: ["React JS", "Node.js", "MongoDB", "Express", "Payment Integration"],
-      github: "https://codingmasterweb.in/",
-      webapp: "https://codingmasterweb.in/",
-    },
-    {
-      id: 7,
-      title: "Image Search App",
-      description:
-        "A React.js-based image search application that allows users to search and download high-quality images from the web. Built using external APIs to ensure a vast library of results for various queries.",
-      image: imagesearchLogo,
-      tags: ["React JS", "API", "Search Feature", "CSS", "Javascript"],
-      github: "https://github.com/codingmastr/Image-Search-App",
-      webapp: "https://imagsearch.netlify.app/",
-    },
-    {
-      id: 8,
-      title: "Image Background Remover",
-      description:
-        "An efficient background removal app built with React.js and API integration. Users can upload any image, remove the background, and download the transparent version for further use.",
-      image: removebgLogo,
-      tags: ["React JS", "API", "Image Processing", "HTML", "CSS", "Javascript"],
-      github: "https://github.com/codingmastr/Image-Background-Remover",
-      webapp: "https://removeyourbg.netlify.app/",
-    },
-  ];  
+
+
+
+
+];

@@ -1,130 +1,115 @@
-import React, { useState } from "react";
+import PropTypes from "prop-types";
+import {
+  FiArrowUpRight,
+  FiBriefcase,
+  FiDownload,
+  FiExternalLink,
+  FiGithub,
+  FiHeart,
+  FiScissors,
+} from "react-icons/fi";
 import { projects } from "../../constants";
 
-const Work = () => {
-  const [selectedProject, setSelectedProject] = useState(null);
+const artworkIcons = {
+  portfolio: FiBriefcase,
+  salon: FiScissors,
+  healthcare: FiHeart,
+};
 
-  const handleOpenModal = (project) => {
-    setSelectedProject(project);
-  };
-
-  const handleCloseModal = () => {
-    setSelectedProject(null);
-  };
+const ProjectArtwork = ({ project }) => {
+  const Icon = artworkIcons[project.visual] || FiBriefcase;
 
   return (
-    <section
-      id="work"
-      className="py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[20vw] font-sans relative"
+    <div
+      className={`project-artwork project-artwork--${project.visual}`}
+      aria-hidden="true"
     >
-      {/* Section Title */}
-      <div className="text-center mb-16">
-        <h2 className="text-4xl font-bold text-white">PROJECTS</h2>
-        <div className="w-32 h-1 bg-purple-500 mx-auto mt-4"></div>
-        <p className="text-gray-400 mt-4 text-lg font-semibold">
-          A showcase of the projects I have worked on, highlighting my skills
-          and experience in various technologies
-        </p>
+      <div className="artwork-window">
+        <span className="artwork-icon"><Icon /></span>
+        <span className="artwork-lines"><span /><span /><span /></span>
       </div>
+      <span className="project-artwork-label">{project.title}</span>
+    </div>
+  );
+};
 
-      {/* Projects Grid */}
-      <div className="grid gap-12 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-        {projects.map((project) => (
-          <div
-            key={project.id}
-            onClick={() => handleOpenModal(project)}
-            className="border border-white bg-gray-900 backdrop-blur-md rounded-2xl shadow-2xl overflow-hidden cursor-pointer hover:shadow-purple-500/50 hover:-translate-y-2 transition-transform duration-300"
-          >
-            <div className="p-4">
-              <img
-                src={project.image}
-                alt={project.title}
-                className="w-full h-48 object-cover rounded-xl"
-              />
-            </div>
-            <div className="p-6">
-              <h3 className="text-2xl font-bold text-white mb-2">
-                {project.title}
-              </h3>
-              <p className="text-gray-500 mb-4 pt-4 line-clamp-3">
-                {project.description}
-              </p>
-              <div className="mb-4">
-                {project.tags.map((tag, index) => (
-                  <span
-                    key={index}
-                    className="inline-block bg-[#251f38] text-xs font-semibold text-purple-500 rounded-full px-2 py-1 mr-2 mb-2"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
+ProjectArtwork.propTypes = {
+  project: PropTypes.shape({
+    title: PropTypes.string.isRequired,
+    visual: PropTypes.string,
+  }).isRequired,
+};
 
-      {/* Modal Container */}
-      {selectedProject && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-90 p-4">
-          <div className="bg-gray-900 rounded-xl shadow-2xl lg:w-full w-[90%] max-w-3xl overflow-hidden relative">
-            <div className="flex justify-end p-4">
-              <button
-                onClick={handleCloseModal}
-                className="text-white text-3xl font-bold hover:text-purple-500"
-              >
-                &times;
-              </button>
-            </div>
+const Work = () => {
+  const sortedProjects = [...projects].sort(
+    (first, second) => Number(Boolean(second.featured)) - Number(Boolean(first.featured))
+  );
 
-            <div className="flex flex-col">
-              <div className="w-full flex justify-center bg-gray-900 px-4">
+  return (
+    <section id="work" className="content-section">
+      <div className="site-container">
+        <header className="section-heading">
+          <p className="section-kicker">Selected work</p>
+          <h2 className="section-title">Projects</h2>
+          <p className="section-description">
+            A mix of full-stack products, useful experiments, and interfaces built to solve real problems.
+          </p>
+        </header>
+
+        <div className="projects-grid">
+          {sortedProjects.map((project, index) => (
+            <article className="project-card" key={project.id}>
+              {project.image ? (
                 <img
-                  src={selectedProject.image}
-                  alt={selectedProject.title}
-                  className="lg:w-full w-[95%] object-contain rounded-xl shadow-2xl"
+                  className="project-image"
+                  src={project.image}
+                  alt={`${project.title} project preview`}
+                  loading="lazy"
                 />
-              </div>
-              <div className="lg:p-8 p-6">
-                <h3 className="lg:text-3xl font-bold text-white mb-4 text-md">
-                  {selectedProject.title}
-                </h3>
-                <p className="text-gray-400 mb-6 lg:text-base text-xs">
-                  {selectedProject.description}
-                </p>
-                <div className="flex flex-wrap gap-2 mb-6">
-                  {selectedProject.tags.map((tag, index) => (
-                    <span
-                      key={index}
-                      className="bg-[#251f38] text-xs font-semibold text-purple-500 rounded-full px-2 py-1"
-                    >
-                      {tag}
-                    </span>
+              ) : (
+                <ProjectArtwork project={project} />
+              )}
+              <div className="project-content">
+                <span className="project-index">PROJECT {String(index + 1).padStart(2, "0")}</span>
+                <h3 className="project-title">{project.title}</h3>
+                <p className="project-description">{project.description}</p>
+                <div className="project-tags" aria-label="Project technologies">
+                  {project.tags.map((tag) => (
+                    <span className="project-tag" key={tag}>{tag}</span>
                   ))}
                 </div>
-                <div className="flex gap-4">
-                  <a
-                    href={selectedProject.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-1/2 bg-gray-800 hover:bg-purple-800 text-gray-400 lg:px-6 lg:py-2 px-2 py-1 rounded-xl lg:text-xl text-sm font-semibold text-center"
-                  >
-                    View Code
-                  </a>
-                  <a
-                    href={selectedProject.webapp}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-1/2 bg-purple-600 hover:bg-purple-800 text-white lg:px-6 lg:py-2 px-2 py-1 rounded-xl lg:text-xl text-sm font-semibold text-center"
-                  >
-                    View Live
-                  </a>
+                <div className="project-actions">
+                  {project.github && (
+                    <a
+                      className="project-action"
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <FiGithub aria-hidden="true" />
+                      Source
+                    </a>
+                  )}
+                  {project.webapp && (
+                    <a
+                      className="project-action"
+                      href={project.webapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {project.webappLabel?.toLowerCase().includes("download")
+                        ? <FiDownload aria-hidden="true" />
+                        : <FiExternalLink aria-hidden="true" />}
+                      {project.webappLabel || "Live demo"}
+                      <FiArrowUpRight aria-hidden="true" />
+                    </a>
+                  )}
                 </div>
               </div>
-            </div>
-          </div>
+            </article>
+          ))}
         </div>
-      )}
+      </div>
     </section>
   );
 };
